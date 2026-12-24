@@ -6,9 +6,7 @@
     <title>AI Automated Bookkeeping | Simple Business, Simple Price</title>
     <meta name="description" content="AI-powered bookkeeping with QuickBooks-quality reports. Starting at $99/month. See your first month FREE before you pay.">
     <meta name="keywords" content="bookkeeping, small business, AI bookkeeping, affordable bookkeeper, QuickBooks, San Diego">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="fonts.css">
     <style>
         * {
             box-sizing: border-box;
@@ -17,7 +15,7 @@
         }
 
         body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            font-family: 'Public Sans', 'Franklin Gothic Book', 'Segoe UI', Arial, sans-serif;
             line-height: 1.6;
             color: #1a1a1a;
             background: #fff;
@@ -44,13 +42,14 @@
         }
 
         .logo-sub {
-            font-size: 0.75rem;
+            font-size: 0.85rem;
             font-weight: 400;
             opacity: 0.7;
             letter-spacing: 2px;
         }
 
         nav a {
+            white-space: nowrap;
             color: white;
             text-decoration: none;
             margin-left: 30px;
@@ -64,7 +63,7 @@
         }
 
         .nav-cta {
-            background: #10b981;
+            background: #0b7a55;
             padding: 10px 20px;
             border-radius: 6px;
             font-weight: 600;
@@ -72,7 +71,7 @@
         }
 
         .nav-cta:hover {
-            background: #059669;
+            background: #08623f;
         }
 
         /* Hero Section */
@@ -91,7 +90,7 @@
         .hero-badge {
             display: inline-block;
             background: rgba(16, 185, 129, 0.2);
-            color: #10b981;
+            color: #34d399;
             padding: 8px 16px;
             border-radius: 20px;
             font-size: 0.85rem;
@@ -108,7 +107,7 @@
         }
 
         .hero h1 span {
-            color: #10b981;
+            color: #34d399;
         }
 
         .hero-sub {
@@ -140,12 +139,12 @@
         }
 
         .btn-primary {
-            background: #10b981;
+            background: #0b7a55;
             color: white;
         }
 
         .btn-primary:hover {
-            background: #059669;
+            background: #08623f;
             transform: translateY(-2px);
         }
 
@@ -167,7 +166,7 @@
             gap: 40px;
             flex-wrap: wrap;
             opacity: 0.8;
-            font-size: 0.9rem;
+            font-size: 0.95rem;
         }
 
         .hero-proof span {
@@ -178,7 +177,7 @@
 
         /* Free Preview Banner */
         .free-preview {
-            background: linear-gradient(90deg, #10b981 0%, #059669 100%);
+            background: #0b7a55;
             color: white;
             text-align: center;
             padding: 20px;
@@ -228,7 +227,7 @@
 
         .section-header p {
             font-size: 1.1rem;
-            color: #666;
+            color: #4a5566;
             max-width: 600px;
             margin: 0 auto;
         }
@@ -274,7 +273,7 @@
         }
 
         .step p {
-            color: #666;
+            color: #4a5566;
             font-size: 0.95rem;
         }
 
@@ -288,25 +287,13 @@
         .feature {
             padding: 30px;
             border-radius: 12px;
-            border: 1px solid #e5e7eb;
-            transition: all 0.2s;
+            border: 1px solid #d5dbe1;
+            border-top: 4px solid #0b7a55;
         }
 
         .feature:hover {
-            border-color: #10b981;
+            border-color: #34d399;
             box-shadow: 0 4px 20px rgba(16, 185, 129, 0.1);
-        }
-
-        .feature-icon {
-            width: 48px;
-            height: 48px;
-            background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(16, 185, 129, 0.2));
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.5rem;
-            margin-bottom: 20px;
         }
 
         .feature h3 {
@@ -316,7 +303,7 @@
         }
 
         .feature p {
-            color: #666;
+            color: #4a5566;
             font-size: 0.95rem;
         }
 
@@ -342,7 +329,7 @@
         }
 
         .pricing-card.featured {
-            border: 3px solid #10b981;
+            border: 3px solid #0b7a55;
         }
 
         .pricing-card.featured::before {
@@ -351,11 +338,11 @@
             top: -12px;
             left: 50%;
             transform: translateX(-50%);
-            background: #10b981;
+            background: #0b7a55;
             color: white;
             padding: 4px 16px;
             border-radius: 20px;
-            font-size: 0.75rem;
+            font-size: 0.85rem;
             font-weight: 700;
             letter-spacing: 0.5px;
         }
@@ -374,18 +361,18 @@
         }
 
         .pricing-card.featured .price {
-            color: #10b981;
+            color: #0b7a55;
         }
 
         .pricing-card .price span {
             font-size: 1rem;
             font-weight: 400;
-            color: #888;
+            color: #4a5566;
         }
 
         .pricing-card .price-note {
-            font-size: 0.9rem;
-            color: #666;
+            font-size: 0.95rem;
+            color: #4a5566;
             margin-bottom: 25px;
         }
 
@@ -410,9 +397,11 @@
             content: "✓";
             position: absolute;
             left: 0;
-            color: #10b981;
+            color: #0b7a55;
             font-weight: 700;
         }
+
+        .pricing-card:not(.featured) li::before { content: "•"; color: #4a5566; }
 
         .pricing-card .btn {
             width: 100%;
@@ -422,7 +411,7 @@
         .pricing-note {
             text-align: center;
             margin-top: 30px;
-            color: #666;
+            color: #4a5566;
             font-size: 0.95rem;
         }
 
@@ -446,31 +435,31 @@
 
         .offer-card.preview {
             background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
-            border: 2px solid #10b981;
+            border: 2px solid #0b7a55;
         }
 
         .offer-card.switcher {
             background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
-            border: 2px solid #3b82f6;
+            border: 2px solid #1f5f9e;
         }
 
         .offer-badge {
             display: inline-block;
             padding: 6px 12px;
             border-radius: 6px;
-            font-size: 0.8rem;
+            font-size: 0.85rem;
             font-weight: 700;
             margin-bottom: 15px;
             letter-spacing: 0.5px;
         }
 
         .offer-card.preview .offer-badge {
-            background: #10b981;
+            background: #0b7a55;
             color: white;
         }
 
         .offer-card.switcher .offer-badge {
-            background: #3b82f6;
+            background: #1f5f9e;
             color: white;
         }
 
@@ -512,7 +501,7 @@
             padding: 8px 0;
             padding-left: 25px;
             position: relative;
-            color: #666;
+            color: #4a5566;
         }
 
         .not-for-you li::before {
@@ -584,12 +573,12 @@
 
         footer p {
             opacity: 0.7;
-            font-size: 0.9rem;
+            font-size: 0.95rem;
             margin-bottom: 10px;
         }
 
         footer a {
-            color: #10b981;
+            color: #34d399;
             text-decoration: none;
         }
 
@@ -598,6 +587,10 @@
         }
 
         /* Responsive */
+        @media (max-width: 1050px) {
+            nav a:not(.nav-cta) { display: none; }
+        }
+
         @media (max-width: 900px) {
             .steps {
                 grid-template-columns: repeat(2, 1fr);
@@ -617,16 +610,18 @@
                 padding: 15px 20px;
             }
 
-            nav {
-                display: none;
-            }
+            .logo-sub { letter-spacing: 0; }
+
+            .nav-cta { margin-left: 12px; padding: 9px 14px; }
 
             .hero {
                 padding: 100px 20px 60px;
             }
 
+            .free-preview .btn { width: 100%; text-align: center; }
+
             .hero h1 {
-                font-size: 1.85rem;
+                font-size: 1.75rem;
             }
 
             .hero-sub {
@@ -677,7 +672,7 @@
         <div class="hero-content">
             <div class="hero-badge">AI-Powered Bookkeeping</div>
             <h1>QuickBooks-Quality Reports.<br><span>Starting at $99/month.</span></h1>
-            <p class="hero-sub">We use AI to categorize your transactions automatically. You just answer a few questions. Your books are always tax-ready.</p>
+            <p class="hero-sub">We use AI to sort your transactions, and we ask you when something isn't clear. Each month you get finished reports, and at year end a package for your tax preparer.</p>
             <div class="hero-cta">
                 <a href="mailto:aiabclientdata@gmail.com?subject=I want to see my first month FREE" class="btn btn-primary">See Your First Month FREE</a>
                 <a href="#pricing" class="btn btn-secondary">View Pricing</a>
@@ -685,7 +680,7 @@
             <div class="hero-proof">
                 <span>&#10003; No contracts</span>
                 <span>&#10003; Cancel anytime</span>
-                <span>&#10003; QuickBooks reports</span>
+                <span>&#10003; First month free</span>
             </div>
         </div>
     </section>
@@ -693,7 +688,7 @@
     <div class="free-preview">
         <div class="free-preview-content">
             <div>
-                <h3>See Your First P&L Before You Pay Anything</h3>
+                <h3>See Your First Profit &amp; Loss Before You Pay Anything</h3>
                 <p>We do the work. You see the results. Then you decide.</p>
             </div>
             <a href="mailto:aiabclientdata@gmail.com?subject=Free Preview Request" class="btn btn-secondary" style="border-color: white;">Request Free Preview</a>
@@ -704,28 +699,28 @@
         <div class="container">
             <div class="section-header">
                 <h2>How It Works</h2>
-                <p>Four simple steps to tax-ready books every month</p>
+                <p>Four simple steps to finished books every month</p>
             </div>
             <div class="steps">
                 <div class="step">
                     <div class="step-number">1</div>
-                    <h3>Connect</h3>
-                    <p>Link your bank accounts through our secure portal. We get read-only access.</p>
+                    <h3>You Send Statements</h3>
+                    <p>Email us your bank and card statements each month. Or connect your accounts through Plaid, if you prefer.</p>
                 </div>
                 <div class="step">
                     <div class="step-number">2</div>
-                    <h3>We Categorize</h3>
-                    <p>Our AI automatically categorizes 90%+ of your transactions. No manual data entry.</p>
+                    <h3>We Do the Books</h3>
+                    <p>Our AI sorts your transactions, and every account must match its statement to the penny.</p>
                 </div>
                 <div class="step">
                     <div class="step-number">3</div>
-                    <h3>You Confirm</h3>
-                    <p>Answer a few quick questions about unclear items. Usually takes 5 minutes or less.</p>
+                    <h3>You Clear Things Up</h3>
+                    <p>Answer a few short questions about anything that isn't clear. We ask; we don't guess.</p>
                 </div>
                 <div class="step">
                     <div class="step-number">4</div>
                     <h3>Reports Delivered</h3>
-                    <p>Get your monthly P&L and Balance Sheet in your portal. Hand year-end to your CPA.</p>
+                    <p>Your Profit &amp; Loss Statement and Balance Sheet arrive each month. At year end, hand the package to your CPA.</p>
                 </div>
             </div>
         </div>
@@ -735,38 +730,32 @@
         <div class="container">
             <div class="section-header">
                 <h2>What's Included</h2>
-                <p>Everything you need for tax-ready books, nothing you don't</p>
+                <p>Everything you need for clean books, nothing you don't</p>
             </div>
             <div class="features-grid">
                 <div class="feature">
-                    <div class="feature-icon">&#128202;</div>
-                    <h3>Monthly P&L Statement</h3>
-                    <p>See exactly where your money went. Revenue, expenses, net profit - all categorized.</p>
+                    <h3>Monthly Profit &amp; Loss Statement</h3>
+                    <p>See exactly where your money went. Revenue, expenses and net profit, sorted by category.</p>
                 </div>
                 <div class="feature">
-                    <div class="feature-icon">&#128200;</div>
                     <h3>Monthly Balance Sheet</h3>
                     <p>Know your financial position. Assets, liabilities, and equity at a glance.</p>
                 </div>
                 <div class="feature">
-                    <div class="feature-icon">&#129302;</div>
                     <h3>AI Categorization</h3>
-                    <p>Our AI learns your business and categorizes transactions automatically. No spreadsheets.</p>
+                    <p>Our AI learns from your answers, so there is less to ask each month. No spreadsheets.</p>
                 </div>
                 <div class="feature">
-                    <div class="feature-icon">&#128187;</div>
                     <h3>Your Own Portal</h3>
-                    <p>Upload documents, view reports, pay invoices - all in one place, anytime.</p>
+                    <p>Send documents, see your reports and pay invoices in one place, once you're a monthly client.</p>
                 </div>
                 <div class="feature">
-                    <div class="feature-icon">&#128176;</div>
                     <h3>1099 Tracking</h3>
                     <p>We track contractor payments so you're ready when 1099 time comes.</p>
                 </div>
                 <div class="feature">
-                    <div class="feature-icon">&#128230;</div>
                     <h3>Year-End Package</h3>
-                    <p>Hand your CPA a complete package. No scrambling at tax time.</p>
+                    <p>Your year's reports and every transaction in one package for your CPA. No scrambling at tax time.</p>
                 </div>
             </div>
         </div>
@@ -785,7 +774,7 @@
                     <p class="price-note">Up to 4 bank/credit card accounts and 200 transactions a month</p>
                     <ul>
                         <li>AI-powered transaction categorization</li>
-                        <li>Monthly Profit & Loss statement</li>
+                        <li>Monthly Profit &amp; Loss Statement</li>
                         <li>Monthly Balance Sheet</li>
                         <li>Your own client portal</li>
                         <li>1099 contractor tracking</li>
@@ -818,6 +807,8 @@
                     <li>You have employees in more than one state</li>
                     <li>You are a nonprofit</li>
                     <li>You need us to be your point of sale or to track your inventory for you</li>
+                    <li>You keep products in stock but can't give us each month's cost of goods sold, or the stock counts and purchases to work it out</li>
+                    <li>You want personal or household books: we work with businesses only</li>
                 </ul>
             </div>
         </div>
@@ -833,7 +824,7 @@
                 <div class="offer-card preview">
                     <div class="offer-badge">FREE PREVIEW</div>
                     <h3>See Your First Month Before You Pay</h3>
-                    <p>We'll do your first month's bookkeeping free. You'll see your Profit & Loss statement. Then you decide if you want to continue.</p>
+                    <p>We'll do your first month's bookkeeping free. You'll see your Profit &amp; Loss Statement. Then you decide if you want to continue.</p>
                     <p style="margin-top: 15px;"><strong>No commitment. No risk. Just results.</strong></p>
                 </div>
                 <div class="offer-card switcher">
@@ -863,7 +854,7 @@
             <p>Simple bookkeeping for simple businesses.</p>
             <p>Del Mar, California</p>
             <p style="margin-top: 20px;"><a href="mailto:aiabclientdata@gmail.com">aiabclientdata@gmail.com</a></p>
-            <p style="margin-top: 30px; font-size: 0.8rem;">&copy; 2026 AI Automated Bookkeeping. All rights reserved. &middot; <a href="/privacy.html">Privacy Policy</a></p>
+            <p style="margin-top: 30px; font-size: 0.85rem;">&copy; 2026 AI Automated Bookkeeping. All rights reserved. &middot; <a href="/privacy.html">Privacy Policy</a></p>
         </div>
     </footer>
 </body>
